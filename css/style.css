@@ -2,7 +2,7 @@
     --primario:#9C2780;
     --primarioOscuro:#891190;
     --secundario:#FFCE00;
-    --secundarioOscuro:rgb(233,287,2);
+    --secundarioOscuro:rgb(233,187,2);
     --blanco:#FFF;
     --negro:#000;
 
@@ -250,13 +250,11 @@ h3{
 /* Pagina del producto */
 
 @media (min-width:768px ) {
-   .camisa{
+  .camisa{
     display: grid;
-    grid-template-columns: 2,1fr;
+    grid-template-columns: repeat(2, 1fr);
     column-gap: 2rem;
-
-
-} 
+}
 }
 
 
@@ -265,9 +263,8 @@ h3{
 }
 
 .formulario{
-
     display: grid;
-    grid-template-columns: repeat(1 1fr);
+    grid-template-columns: repeat(1, 1fr);
     gap: 2rem;
 }
 
