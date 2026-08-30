@@ -300,3 +300,22 @@ h3{
 }
 
 
+.formulario__mensaje{
+    grid-column: 1/3;
+    text-align: center;
+    font-family: var(--fuentePrincipal);
+    font-size: 1.8rem;
+    padding: .5rem;
+}
+
+.formulario__mensaje--exito{
+    color: var(--secundario);
+}
+
+.formulario__mensaje--error{
+    color: #ff6b6b;
+}
+
+.formulario__mensaje--oculto{
+    visibility: hidden;
+}

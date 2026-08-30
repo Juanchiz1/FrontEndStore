@@ -1,13 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FrontEnd Store</title>
+    <title>FrontEnd Store - Producto</title>
     <link rel="stylesheet" href="css/normalize.css">
     <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-
 </head>
 <body>
 
@@ -19,41 +18,40 @@
 
     <nav class="navegacion">
         <a class="navegacion__enlace navegacion__enlace__activo" href="index.html">Tienda</a>
-        <a class="navegacion__enlace"  href="nosotros.html">Nosotros</a>
+        <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
     </nav>
 
     <main class="contenedor">
-        <h1>React JS</h1>
-        
-        <div class="camisa">
-            <img class="camisa__imagen" src="img/3.jpg" alt="imagen del producto">
-        <div class="camisa__contenido">
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati quas enim saepe, veniam odit sequi inventore ea eligendi explicabo eaque, autem nisi earum neque aspernatur, repudiandae quam accusamus suscipit provident!</p>
-            
-            <form class="formulario">
-                <select class="formulario__campo">
-                    <option disabled selected>--Seleccionar Talla--</option>
-                    <option>Chica</option>
-                    <option>Mediana</option>
-                    <option>Grande</option>
+        <h1 class="producto-detalle__titulo">Cargando producto...</h1>
 
+        <div class="camisa">
+            <img class="camisa__imagen" src="img/1.jpg" alt="imagen del producto">
+        <div class="camisa__contenido">
+            <p class="camisa__descripcion"></p>
+            <p class="camisa__precio"></p>
+
+            <form class="formulario">
+                <select class="formulario__campo" id="talla" name="talla">
+                    <option value="" disabled selected>--Seleccionar Talla--</option>
+                    <option value="Chica">Chica</option>
+                    <option value="Mediana">Mediana</option>
+                    <option value="Grande">Grande</option>
                 </select>
 
-                <input class="formulario__campo" type="number" placeholder="cantidad" min="1">
+                <input class="formulario__campo" id="cantidad" name="cantidad" type="number" placeholder="cantidad" min="1" value="1">
                 <input class="formulario__submit" type="submit" value="Agregar al Carrito">
-
+                <p class="formulario__mensaje formulario__mensaje--oculto"></p>
             </form>
         </div>
-
         </div>
-
-       
 
     </main>
 
     <footer class="footer">
         <p class="footer__texto">FrontEnd Store Todos Los Derechos Reservados</p>
     </footer>
-    
+
+    <script src="js/productos.js"></script>
+    <script src="js/producto.js"></script>
 </body>
 </html>
