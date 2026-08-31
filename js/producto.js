@@ -31,7 +31,14 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    console.log('Agregado al carrito (pendiente conectar):', { id: producto.id, talla, cantidad });
+    agregarAlCarrito({
+  id: producto.id,
+  nombre: producto.nombre,
+  precio: producto.precio,
+  imagen: producto.imagen,
+  talla,
+  cantidad,
+});    
     mostrarMensaje('¡Producto agregado al carrito!', 'exito');
     formulario.reset();
   });

@@ -319,3 +319,97 @@ h3{
 .formulario__mensaje--oculto{
     visibility: hidden;
 }
+
+/* Carrito - contador en el nav */
+
+.navegacion__carrito{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.carrito__contador{
+    background-color: var(--secundario);
+    color: var(--primarioOscuro);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1.4rem;
+    border-radius: 50%;
+    min-width: 2.2rem;
+    height: 2.2rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 .3rem;
+}
+
+.carrito__contador--oculto{
+    display: none;
+}
+
+/* Pagina del carrito */
+
+.carrito__tabla{
+    width: 100%;
+    border-collapse: collapse;
+    color: var(--blanco);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+}
+
+.carrito__tabla th,
+.carrito__tabla td{
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--primarioOscuro);
+}
+
+.carrito__imagen{
+    width: 6rem;
+}
+
+.carrito__eliminar{
+    background-color: transparent;
+    border: none;
+    color: var(--blanco);
+    font-size: 2rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.carrito__eliminar:hover{
+    color: var(--secundario);
+}
+
+.carrito__tabla--oculto{
+    display: none;
+}
+
+.carrito__vacio{
+    text-align: center;
+}
+
+.carrito__vacio--oculto{
+    display: none;
+}
+
+.carrito__resumen{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.carrito__total{
+    font-family: var(--fuentePrincipal);
+    font-size: 2.8rem;
+    color: var(--secundario);
+}
+
+.carrito__vaciar{
+    cursor: pointer;
+    width: auto;
+    padding: 1.5rem 3rem;
+}
