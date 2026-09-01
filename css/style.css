@@ -156,11 +156,29 @@ h3{
     background-color: var(--primarioOscuro);
     padding: 1rem;
     width: 100%;
+    overflow: hidden;
+    border-radius: .5rem;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
 
+.producto:hover{
+    transform: translateY(-.8rem);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,.4);
+}
+
+.producto a{
+    text-decoration: none;
+    display: block;
 }
 
 .producto__imagen{
+    display: block;
+    width: 100%;
+    transition: transform .4s ease;
+}
 
+.producto:hover .producto__imagen{
+    transform: scale(1.05);
 }
 
 .producto__informacion{
