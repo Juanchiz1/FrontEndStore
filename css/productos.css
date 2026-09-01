@@ -1,0 +1,121 @@
+/* GRID */
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 2rem;
+    row-gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.producto{
+    position: relative;
+    background-color: var(--primarioOscuro);
+    padding: 1rem;
+    width: 100%;
+    overflow: hidden;
+    border-radius: .8rem;
+    border: 2px solid transparent;
+    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    opacity: 0;
+    transform: translateY(3rem);
+}
+
+.producto--visible{
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity .6s ease, transform .6s ease;
+}
+
+.producto:hover{
+    transform: translateY(-1rem) scale(1.02);
+    box-shadow: 0 1.5rem 3rem rgba(0,0,0,.5), 0 0 0 1px var(--secundario);
+    border-color: var(--secundario);
+}
+
+.producto a{
+    text-decoration: none;
+    display: block;
+    position: relative;
+}
+
+.producto__imagen{
+    display: block;
+    width: 100%;
+    transition: transform .5s ease, filter .5s ease;
+}
+
+.producto:hover .producto__imagen{
+    transform: scale(1.08) rotate(-1deg);
+    filter: brightness(1.1);
+}
+
+.producto__overlay{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,.75) 100%);
+    opacity: 0;
+    transition: opacity .35s ease;
+}
+
+.producto:hover .producto__overlay{
+    opacity: 1;
+}
+
+.producto__overlay span{
+    font-family: var(--fuentePrincipal);
+    color: var(--secundario);
+    font-size: 1.8rem;
+    letter-spacing: .1rem;
+    transform: translateY(1rem);
+    transition: transform .35s ease;
+}
+
+.producto:hover .producto__overlay span{
+    transform: translateY(0);
+}
+
+.producto__nombre,
+.producto__precio{
+    transition: color .3s ease;
+}
+
+.producto:hover .producto__precio{
+    color: var(--secundario);
+    text-shadow: 0 0 1.5rem rgba(255,206,0,.6);
+}
+
+/* Graficos */
+
+.grafico{
+    min-height: 300px;
+    background: no-repeat;
+    background-size: cover;
+}
+
+.grafico--camisas{
+    grid-row: 2/3;
+    grid-column: 1/3;
+    background-image: url(../img/grafico1.jpg);
+}
+
+.grafico--node{
+    background-image: url(../img/grafico2.jpg);
+    grid-column: 1/3;
+    grid-row: 8/9;
+}
+
+@media (min-width: 768px) {
+    .grafico--node{
+        grid-row: 5/6;
+        grid-column: 2/4;
+    }
+}

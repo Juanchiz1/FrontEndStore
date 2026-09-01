@@ -1,0 +1,37 @@
+.footer{
+    background-color: var(--primarioOscuro);
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.footer__texto{
+    text-align: center;
+    font-family: var(--fuentePrincipal);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.footer__redes{
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.footer__enlace{
+    color: var(--blanco);
+    font-size: 1.6rem;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: color .3s ease;
+}
+
+.footer__enlace:hover{
+    color: var(--secundario);
+}
+
+.footer__anio{
+    font-size: 1.3rem;
+    color: var(--blanco);
+    opacity: .7;
+    margin-top: .8rem;
+    font-family: Arial, Helvetica, sans-serif;
+}

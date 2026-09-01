@@ -6,7 +6,12 @@
     <title>FrontEnd Store - Carrito</title>
     <link rel="stylesheet" href="css/normalize.css">
     <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/navegacion.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/carrito.css">
     <meta name="description" content="Revisa los productos que has agregado a tu carrito en FrontEnd Store.">
     <meta property="og:title" content="FrontEnd Store - Carrito">
     <meta property="og:description" content="Revisa los productos que has agregado a tu carrito en FrontEnd Store.">
@@ -21,10 +26,13 @@
 <body>
 
     <header class="header">
+    <div class="header__contenedor">
         <a href="index.html">
             <img class="header__logo" src="img/logo.png" alt="logotipo">
         </a>
-    </header>
+        <button class="header__menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+</header>
 
     <nav class="navegacion">
         <a class="navegacion__enlace" href="index.html">Tienda</a>
@@ -77,5 +85,6 @@
 
     <script src="js/carrito.js"></script>
     <script src="js/carrito-pagina.js"></script>
+    <script src="js/menu.js"></script>
 </body>
 </html>

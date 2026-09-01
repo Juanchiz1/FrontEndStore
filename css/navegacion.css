@@ -1,0 +1,70 @@
+/* Navegacion */
+
+.navegacion{
+    background-color: var(--primarioOscuro);
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.navegacion__enlace{
+    font-family: var(--fuentePrincipal);
+    color: var(--blanco);
+    font-size: 3rem;
+}
+
+.navegacion__enlace:hover,
+.navegacion__enlace__activo{
+    color: var(--secundario);
+}
+
+@media (max-width: 767px) {
+    .header__menu-boton{
+        display: block;
+    }
+
+    .navegacion{
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+        padding: 0;
+        transition: max-height .4s ease, padding .4s ease;
+    }
+
+    .navegacion--activa{
+        max-height: 30rem;
+        padding: 1rem 0;
+    }
+
+    .navegacion__enlace{
+        padding: 1rem 0;
+    }
+}
+
+.navegacion__carrito{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.carrito__contador{
+    background-color: var(--secundario);
+    color: var(--primarioOscuro);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1.4rem;
+    border-radius: 50%;
+    min-width: 2.2rem;
+    height: 2.2rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 .3rem;
+}
+
+.carrito__contador--oculto{
+    display: none;
+}

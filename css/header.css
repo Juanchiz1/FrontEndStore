@@ -1,0 +1,32 @@
+/* Esto es el header */
+
+.header{
+    display: flex;
+    justify-content: center;
+}
+
+.header__logo{
+    margin: 3rem 0;
+}
+
+.header__contenedor{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+}
+
+.header__menu-boton{
+    display: none;
+    position: absolute;
+    right: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--blanco);
+    font-size: 3.2rem;
+    cursor: pointer;
+    line-height: 1;
+}
