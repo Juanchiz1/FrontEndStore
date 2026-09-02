@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="css/navegacion.css">
 <link rel="stylesheet" href="css/footer.css">
 <link rel="stylesheet" href="css/productos.css">
+<link rel="stylesheet" href="css/buscador.css">
     <meta name="description" content="Camisetas con los logos de tus lenguajes y frameworks favoritos: React, Vue, Angular, Node.js y más. Hechas por y para developers.">
     <meta property="og:title" content="FrontEnd Store - Camisetas para developers">
     <meta property="og:description" content="Camisetas con los logos de tus lenguajes y frameworks favoritos: React, Vue, Angular, Node.js y más. Hechas por y para developers.">
@@ -45,6 +46,20 @@
 
     <main class="contenedor">
         <h1>Nuestros Productos</h1> 
+
+        <div class="buscador">
+    <input
+        type="text"
+        class="buscador__campo"
+        id="buscador"
+        placeholder="Buscar producto (ej: React, Sass, Node...)"
+        autocomplete="off"
+    >
+</div>
+
+<p class="buscador__sin-resultados buscador__sin-resultados--oculto">
+    No encontramos productos con ese nombre 😕
+</p>
 
     <div class="grid">
     
@@ -278,6 +293,7 @@
     <script src="js/carrito.js"></script>
     <script src="js/animaciones.js"></script>
     <script src="js/menu.js"></script>
+    <script src="js/buscador.js"></script>
     
 </body>
 </html>
