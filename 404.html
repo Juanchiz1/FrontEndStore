@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrontEnd Store - Página no encontrada</title>
+    <meta name="description" content="La página que buscas no existe en FrontEnd Store.">
+    <meta name="theme-color" content="#9C2780">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+    <link rel="apple-touch-icon" href="img/favicon-180.png">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/navegacion.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/error.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__contenedor">
+            <a href="index.html">
+                <img class="header__logo" src="img/logo.png" alt="logotipo">
+            </a>
+            <button class="header__menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        </div>
+    </header>
+
+    <nav class="navegacion">
+        <a class="navegacion__enlace" href="index.html">Tienda</a>
+        <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+        <a class="navegacion__enlace navegacion__carrito" href="carrito.html">
+            Carrito <span class="carrito__contador carrito__contador--oculto">0</span>
+        </a>
+    </nav>
+
+    <main class="contenedor error">
+        <p class="error__codigo">404</p>
+        <h1 class="error__titulo">Esta camiseta no existe... todavía</h1>
+        <p class="error__texto">
+            La página que buscas no la encontramos. Puede que el enlace esté roto
+            o que el producto ya se haya agotado.
+        </p>
+        <a class="error__boton" href="index.html">Volver a la tienda</a>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__texto">FrontEnd Store Todos Los Derechos Reservados</p>
+        <div class="footer__redes">
+            <a class="footer__enlace" href="https://github.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="footer__enlace" href="https://linkedin.com/in/TU_USUARIO" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="footer__enlace" href="https://twitter.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">Twitter</a>
+        </div>
+        <p class="footer__anio"></p>
+    </footer>
+
+    <script src="js/carrito.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+</html>
