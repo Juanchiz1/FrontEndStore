@@ -56,6 +56,15 @@
         placeholder="Buscar producto (ej: React, Sass, Node...)"
         autocomplete="off"
     >
+
+    <select class="buscador__orden" id="orden">
+        <option value="original">Ordenar por...</option>
+        <option value="nombre-asc">Nombre A-Z</option>
+        <option value="nombre-desc">Nombre Z-A</option>
+        <option value="precio-asc">Precio: menor a mayor</option>
+        <option value="precio-desc">Precio: mayor a menor</option>
+    </select>
+
 </div>
 
 <p class="buscador__sin-resultados buscador__sin-resultados--oculto">
@@ -296,6 +305,7 @@
     <script src="js/menu.js"></script>
     <script src="js/buscador.js"></script>
     <script src="js/scroll-arriba.js"></script>
+    <script src="js/orden.js"></script>
     
 </body>
 </html>
