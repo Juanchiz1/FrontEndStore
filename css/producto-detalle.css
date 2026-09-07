@@ -63,3 +63,34 @@
 .formulario__mensaje--oculto{
     visibility: hidden;
 }
+
+.producto-detalle__encabezado{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.producto-detalle__favorito{
+    background: none;
+    border: 2px solid var(--secundario);
+    color: var(--secundario);
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+    font-size: 2.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform .3s ease, background-color .3s ease;
+}
+
+.producto-detalle__favorito:hover{
+    transform: scale(1.1);
+}
+
+.producto-detalle__favorito--activo{
+    background-color: var(--secundario);
+    color: #ff4d6d;
+}

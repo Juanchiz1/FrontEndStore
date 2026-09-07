@@ -1,0 +1,12 @@
+.favoritos__vacio{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.favoritos__vacio--oculto{
+    display: none;
+}
+
+.favoritos__grid--oculto{
+    display: none;
+}

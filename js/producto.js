@@ -32,13 +32,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     agregarAlCarrito({
-  id: producto.id,
-  nombre: producto.nombre,
-  precio: producto.precio,
-  imagen: producto.imagen,
-  talla,
-  cantidad,
-});    
+      id: producto.id,
+      nombre: producto.nombre,
+      precio: producto.precio,
+      imagen: producto.imagen,
+      talla,
+      cantidad,
+    });
+
     mostrarMensaje('¡Producto agregado al carrito!', 'exito');
     formulario.reset();
   });
@@ -52,4 +53,26 @@ document.addEventListener('DOMContentLoaded', () => {
       mensaje.classList.add('formulario__mensaje--oculto');
     }, 2500);
   }
+
+  // --- Favoritos ---
+  const botonFavorito = document.querySelector('.producto-detalle__favorito');
+
+  function pintarFavorito() {
+    if (esFavorito(producto.id)) {
+      botonFavorito.classList.add('producto-detalle__favorito--activo');
+      botonFavorito.textContent = '♥';
+      botonFavorito.setAttribute('aria-label', 'Quitar de favoritos');
+    } else {
+      botonFavorito.classList.remove('producto-detalle__favorito--activo');
+      botonFavorito.textContent = '♡';
+      botonFavorito.setAttribute('aria-label', 'Agregar a favoritos');
+    }
+  }
+
+  pintarFavorito();
+
+  botonFavorito.addEventListener('click', () => {
+    toggleFavorito(producto.id);
+    pintarFavorito();
+  });
 });

@@ -4,16 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FrontEnd Store - Producto</title>
-    <link rel="stylesheet" href="css/normalize.css">
-    <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/header.css">
-<link rel="stylesheet" href="css/navegacion.css">
-<link rel="stylesheet" href="css/footer.css">
-<link rel="stylesheet" href="css/producto-detalle.css">
-<link rel="stylesheet" href="css/scroll-arriba.css">
-     <meta name="description" content="Camisetas para developers con los logos de tus lenguajes y frameworks favoritos..">
+    <meta name="description" content="Camisetas para developers con los logos de tus lenguajes y frameworks favoritos.">
     <meta property="og:title" content="FrontEnd Store - Producto">
     <meta property="og:description" content="Camisetas para developers con los logos de tus lenguajes y frameworks favoritos.">
     <meta property="og:type" content="website">
@@ -23,29 +14,42 @@
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
     <link rel="apple-touch-icon" href="img/favicon-180.png">
-
+    <link rel="stylesheet" href="css/normalize.css">
+    <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/navegacion.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/producto-detalle.css">
+    <link rel="stylesheet" href="css/scroll-arriba.css">
 </head>
 <body>
 
-   <header class="header">
-    <div class="header__contenedor">
-        <a href="index.html">
-            <img class="header__logo" src="img/logo.png" alt="logotipo">
-        </a>
-        <button class="header__menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    </div>
-</header>
+    <header class="header">
+        <div class="header__contenedor">
+            <a href="index.html">
+                <img class="header__logo" src="img/logo.png" alt="logotipo">
+            </a>
+            <button class="header__menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        </div>
+    </header>
 
     <nav class="navegacion">
-        <a class="navegacion__enlace navegacion__enlace__activo" href="index.html">Tienda</a>
-        <a class="navegacion__enlace navegacion__favoritos" href="favoritos.html">
-    ♥ <span class="favoritos__contador favoritos__contador--oculto">0</span>
-</a>
+        <a class="navegacion__enlace" href="index.html">Tienda</a>
         <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+        <a class="navegacion__enlace navegacion__favoritos" href="favoritos.html">
+            ♥ <span class="favoritos__contador favoritos__contador--oculto">0</span>
+        </a>
+        <a class="navegacion__enlace navegacion__carrito" href="carrito.html">
+            Carrito <span class="carrito__contador carrito__contador--oculto">0</span>
+        </a>
     </nav>
 
     <main class="contenedor">
-        <h1 class="producto-detalle__titulo">Cargando producto...</h1>
+        <div class="producto-detalle__encabezado">
+            <h1 class="producto-detalle__titulo">Cargando producto...</h1>
+            <button class="producto-detalle__favorito" type="button" aria-label="Agregar a favoritos">♡</button>
+        </div>
 
         <div class="camisa">
             <img class="camisa__imagen" src="img/1.jpg" alt="imagen del producto">
@@ -69,25 +73,25 @@
         </div>
 
     </main>
-     
-    <button class="scroll-arriba" type="button" aria-label="Volver arriba">↑</button>
-    <script src="js/productos.js"></script>
-    <script src="js/producto.js"></script>
-    <script src="js/carrito.js"></script>
 
+    <button class="scroll-arriba" type="button" aria-label="Volver arriba">↑</button>
 
     <footer class="footer">
-    <p class="footer__texto">FrontEnd Store Todos Los Derechos Reservados</p>
-    <div class="footer__redes">
-        <a class="footer__enlace" href="https://github.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="footer__enlace" href="https://linkedin.com/in/TU_USUARIO" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="footer__enlace" href="https://twitter.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">Twitter</a>
-    </div>
-    <p class="footer__anio"></p>
-</footer>
+        <p class="footer__texto">FrontEnd Store Todos Los Derechos Reservados</p>
+        <div class="footer__redes">
+            <a class="footer__enlace" href="https://github.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="footer__enlace" href="https://linkedin.com/in/TU_USUARIO" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="footer__enlace" href="https://twitter.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">Twitter</a>
+        </div>
+        <p class="footer__anio"></p>
+    </footer>
 
-<script src="js/menu.js"></script>
-<script src="js/scroll-arriba.js"></script>
-<script src="js/favoritos.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/favoritos.js"></script>
+    <script src="js/producto.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/scroll-arriba.js"></script>
+    <script src="js/footer.js"></script>
 </body>
 </html>
