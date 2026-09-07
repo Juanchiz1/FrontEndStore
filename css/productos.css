@@ -119,3 +119,31 @@
         grid-column: 2/4;
     }
 }
+
+.producto__favorito{
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 5;
+    width: 3.6rem;
+    height: 3.6rem;
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(0,0,0,.5);
+    color: var(--blanco);
+    font-size: 2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color .3s ease, transform .3s ease, color .3s ease;
+}
+
+.producto__favorito:hover{
+    transform: scale(1.15);
+}
+
+.producto__favorito--activo{
+    color: #ff4d6d;
+    background-color: rgba(0,0,0,.65);
+}

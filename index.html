@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FrontEnd Store</title>
+    <title>FrontEnd Store - Camisetas para developers</title>
     <link rel="stylesheet" href="css/normalize.css">
     <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/header.css">
-<link rel="stylesheet" href="css/navegacion.css">
-<link rel="stylesheet" href="css/footer.css">
-<link rel="stylesheet" href="css/productos.css">
-<link rel="stylesheet" href="css/buscador.css">
-<link rel="stylesheet" href="css/scroll-arriba.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/navegacion.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/productos.css">
+    <link rel="stylesheet" href="css/buscador.css">
+    <link rel="stylesheet" href="css/scroll-arriba.css">
     <meta name="description" content="Camisetas con los logos de tus lenguajes y frameworks favoritos: React, Vue, Angular, Node.js y más. Hechas por y para developers.">
     <meta property="og:title" content="FrontEnd Store - Camisetas para developers">
     <meta property="og:description" content="Camisetas con los logos de tus lenguajes y frameworks favoritos: React, Vue, Angular, Node.js y más. Hechas por y para developers.">
@@ -23,289 +23,266 @@
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
     <link rel="apple-touch-icon" href="img/favicon-180.png">
-
-
 </head>
 <body>
 
     <header class="header">
-    <div class="header__contenedor">
-        <a href="index.html">
-            <img class="header__logo" src="img/logo.png" alt="logotipo">
-        </a>
-        <button class="header__menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    </div>
-</header>
+        <div class="header__contenedor">
+            <a href="index.html">
+                <img class="header__logo" src="img/logo.png" alt="logotipo">
+            </a>
+            <button class="header__menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        </div>
+    </header>
 
     <nav class="navegacion">
         <a class="navegacion__enlace navegacion__enlace__activo" href="index.html">Tienda</a>
-        <a class="navegacion__enlace"  href="nosotros.html">Nosotros</a>
+        <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+        <a class="navegacion__enlace navegacion__favoritos" href="favoritos.html">
+            ♥ <span class="favoritos__contador favoritos__contador--oculto">0</span>
+        </a>
         <a class="navegacion__enlace navegacion__carrito" href="carrito.html">
-    Carrito <span class="carrito__contador carrito__contador--oculto">0</span>
-</a>
+            Carrito <span class="carrito__contador carrito__contador--oculto">0</span>
+        </a>
     </nav>
 
     <main class="contenedor">
-        <h1>Nuestros Productos</h1> 
+        <h1>Nuestros Productos</h1>
 
         <div class="buscador">
-    <input
-        type="text"
-        class="buscador__campo"
-        id="buscador"
-        placeholder="Buscar producto (ej: React, Sass, Node...)"
-        autocomplete="off"
-    >
+            <input
+                type="text"
+                class="buscador__campo"
+                id="buscador"
+                placeholder="Buscar producto (ej: React, Sass, Node...)"
+                autocomplete="off"
+            >
 
-    <select class="buscador__orden" id="orden">
-        <option value="original">Ordenar por...</option>
-        <option value="nombre-asc">Nombre A-Z</option>
-        <option value="nombre-desc">Nombre Z-A</option>
-        <option value="precio-asc">Precio: menor a mayor</option>
-        <option value="precio-desc">Precio: mayor a menor</option>
-    </select>
+            <select class="buscador__orden" id="orden">
+                <option value="original">Ordenar por...</option>
+                <option value="nombre-asc">Nombre A-Z</option>
+                <option value="nombre-desc">Nombre Z-A</option>
+                <option value="precio-asc">Precio: menor a mayor</option>
+                <option value="precio-desc">Precio: mayor a menor</option>
+            </select>
+        </div>
 
-</div>
+        <p class="buscador__sin-resultados buscador__sin-resultados--oculto">
+            No encontramos productos con ese nombre 😕
+        </p>
 
-<p class="buscador__sin-resultados buscador__sin-resultados--oculto">
-    No encontramos productos con ese nombre 😕
-</p>
+        <div class="grid">
 
-    <div class="grid">
-    
-    <div class="producto">
-        <a href="producto.html?id=1">
-            <img  class="producto__imagen" src="img/1.jpg" alt="Logo de VueJs">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">VueJs</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="1" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=1">
+                    <img class="producto__imagen" src="img/1.jpg" alt="Logo de VueJs">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">VueJs</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 1 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 1 -->
-
-     <div class="producto">
-        <a href="producto.html?id=2">
-            <img  class="producto__imagen" src="img/2.jpg" alt="Logo de VueJs">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">AngularJS</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="2" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=2">
+                    <img class="producto__imagen" src="img/2.jpg" alt="Logo de AngularJS">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">AngularJS</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 2 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 2 -->
-
-     <div class="producto">
-        <a href="producto.html?id=3">
-            <img  class="producto__imagen" src="img/3.jpg" alt="Logo de ReactJS">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">ReactJS</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="3" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=3">
+                    <img class="producto__imagen" src="img/3.jpg" alt="Logo de ReactJS">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">ReactJS</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 3 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 3 -->
-
-     <div class="producto">
-        <a href="producto.html?id=4">
-            <img  class="producto__imagen" src="img/4.jpg" alt="Logo de ReduxJs">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">ReduxJs</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="4" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=4">
+                    <img class="producto__imagen" src="img/4.jpg" alt="Logo de ReduxJs">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">ReduxJs</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 4 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 4 -->
-
-     <div class="producto">
-        <a href="producto.html?id=5">
-            <img  class="producto__imagen" src="img/5.jpg" alt="Logo de Node.Js">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">Node.Js</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="5" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=5">
+                    <img class="producto__imagen" src="img/5.jpg" alt="Logo de Node.Js">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">Node.Js</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 5 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 5 -->
-
-     <div class="producto">
-        <a href="producto.html?id=6">
-            <img  class="producto__imagen" src="img/6.jpg" alt="Logo de SASS">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">SASS</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="6" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=6">
+                    <img class="producto__imagen" src="img/6.jpg" alt="Logo de SASS">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">SASS</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 6 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 6 -->
-
-     <div class="producto">
-        <a href="producto.html?id=7">
-            <img  class="producto__imagen" src="img/7.jpg" alt="Logo de HTML 5">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">HTML 5</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="7" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=7">
+                    <img class="producto__imagen" src="img/7.jpg" alt="Logo de HTML 5">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">HTML 5</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 7 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 7 -->
-
-    <div class="producto">
-        <a href="producto.html?id=8">
-            <img  class="producto__imagen" src="img/8.jpg" alt="Logo de GitHub">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">GitHub</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="8" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=8">
+                    <img class="producto__imagen" src="img/8.jpg" alt="Logo de GitHub">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">GitHub</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 8 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 8 -->
-
-    <div class="producto">
-        <a href="producto.html?id=9">
-            <img  class="producto__imagen" src="img/9.jpg" alt="Logo de Bulma css">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">Bulma css</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="9" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=9">
+                    <img class="producto__imagen" src="img/9.jpg" alt="Logo de Bulma css">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">Bulma css</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 9 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 9 -->
-
-    <div class="producto">
-        <a href="producto.html?id=10">
-            <img  class="producto__imagen" src="img/10.jpg" alt="Logo de TypeScript">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">TypeScript</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="10" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=10">
+                    <img class="producto__imagen" src="img/10.jpg" alt="Logo de TypeScript">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">TypeScript</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 10 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 10 -->
-
-      <div class="producto">
-        <a href="producto.html?id=11">
-            <img  class="producto__imagen" src="img/11.jpg" alt="Logo de Drupal">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">Drupal</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="11" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=11">
+                    <img class="producto__imagen" src="img/11.jpg" alt="Logo de Drupal">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">Drupal</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 11 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 11 -->
-
-      <div class="producto">
-        <a href="producto.html?id=12">
-            <img  class="producto__imagen" src="img/12.jpg" alt="Logo de JavaScript">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">JavaScript</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="12" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=12">
+                    <img class="producto__imagen" src="img/12.jpg" alt="Logo de JavaScript">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">JavaScript</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 12 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 12 -->
-
-      <div class="producto">
-        <a href="producto.html?id=13">
-            <img  class="producto__imagen" src="img/13.jpg" alt="Logo de GraphQL">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">GraphQL</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="13" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=13">
+                    <img class="producto__imagen" src="img/13.jpg" alt="Logo de GraphQL">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">GraphQL</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 13 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 13 -->
-
-      <div class="producto">
-        <a href="producto.html?id=14">
-            <img  class="producto__imagen" src="img/14.jpg" alt="Logo de WordPress">
-            <div class="producto__overlay"><span>Ver producto →</span></div>
-
-            <div class="producto__informacion">
-                <p class="producto__nombre">WordPress</p>
-                <p class="producto__precio">$25</p>
+            <div class="producto">
+                <button class="producto__favorito" type="button" data-id="14" aria-label="Agregar a favoritos">♡</button>
+                <a href="producto.html?id=14">
+                    <img class="producto__imagen" src="img/14.jpg" alt="Logo de WordPress">
+                    <div class="producto__overlay"><span>Ver producto →</span></div>
+                    <div class="producto__informacion">
+                        <p class="producto__nombre">WordPress</p>
+                        <p class="producto__precio">$25</p>
+                    </div>
+                </a>
             </div>
-        </a>
+            <!-- FIN DE LA CLASE PRODUCTO 14 -->
 
-    </div>
-    <!-- FIN DE LA CLASE PRODUCTO 10 -->
-    
-    <div class="grafico grafico--camisas">
+            <div class="grafico grafico--camisas"></div>
+            <div class="grafico grafico--node"></div>
 
-    </div>
+        </div>
 
-    <div class="grafico grafico--node">
-
-    </div>
-
-    
-
-    
-
-    </div>
-
-    
     </main>
 
-   <button class="scroll-arriba" type="button" aria-label="Volver arriba">↑</button>
+    <button class="scroll-arriba" type="button" aria-label="Volver arriba">↑</button>
 
     <footer class="footer">
-    <p class="footer__texto">FrontEnd Store Todos Los Derechos Reservados</p>
-    <div class="footer__redes">
-        <a class="footer__enlace" href="https://github.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="footer__enlace" href="https://linkedin.com/in/TU_USUARIO" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="footer__enlace" href="https://twitter.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">Twitter</a>
-    </div>
-    <p class="footer__anio"></p>
-</footer>
+        <p class="footer__texto">FrontEnd Store Todos Los Derechos Reservados</p>
+        <div class="footer__redes">
+            <a class="footer__enlace" href="https://github.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="footer__enlace" href="https://linkedin.com/in/TU_USUARIO" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="footer__enlace" href="https://twitter.com/TU_USUARIO" target="_blank" rel="noopener noreferrer">Twitter</a>
+        </div>
+        <p class="footer__anio"></p>
+    </footer>
 
- <script src="js/productos.js"></script>
-    <script src="js/producto.js"></script>
+    <script src="js/productos.js"></script>
     <script src="js/carrito.js"></script>
+    <script src="js/favoritos.js"></script>
     <script src="js/animaciones.js"></script>
     <script src="js/menu.js"></script>
     <script src="js/buscador.js"></script>
     <script src="js/scroll-arriba.js"></script>
     <script src="js/orden.js"></script>
-    
+    <script src="js/favoritos-index.js"></script>
+    <script src="js/footer.js"></script>
 </body>
 </html>
