@@ -52,7 +52,7 @@ Abre `index.html` con Live Server o cualquier servidor local.
 
 ## Demo
 
-[TU_LINK_LIVE](https://juanchiz1.github.io/FrontEndStore/)
+[LINK](https://juanchiz1.github.io/FrontEndStore/)
 
 ---
 
